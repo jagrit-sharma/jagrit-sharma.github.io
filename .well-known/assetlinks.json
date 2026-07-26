@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.jagrit_sharma.systol",
+    "sha256_cert_fingerprints": ["3F:1B:BE:2F:6B:0D:E7:42:A1:03:AC:5E:07:86:4D:BC:29:D4:DB:2E:2E:E2:B6:D8:49:4F:03:44:44:F6:13:BA"]
+  }
+}]
